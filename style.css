@@ -1,0 +1,107 @@
+:root { --primary:#16a34a; }
+
+body {
+  background:#0f172a;
+  color:white;
+  font-family:sans-serif;
+  padding:16px;
+  margin:0;
+}
+
+.title {
+  text-align:center;
+  font-size:2rem;
+  margin-bottom:15px;
+}
+
+.input-field {
+  width:100%;
+  padding:12px;
+  margin-bottom:8px;
+  border-radius:10px;
+  border:none;
+  background:#1e293b;
+  color:white;
+}
+
+.btn {
+  padding:12px;
+  border-radius:10px;
+  background:#1e293b;
+  width:48%;
+  display:inline-block;
+  text-align:center;
+  cursor:pointer;
+}
+
+.active {
+  background:var(--primary);
+}
+
+.image-buttons,
+.payment-buttons {
+  display:flex;
+  gap:8px;
+  margin-bottom:10px;
+}
+
+.preview-img {
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:10px;
+  display:none;
+  margin-bottom:10px;
+}
+
+.total-box {
+  background:#dc2626;
+  padding:15px;
+  border-radius:12px;
+  text-align:center;
+  margin-bottom:10px;
+}
+
+.action-btn {
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  margin-bottom:8px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.save { background:#16a34a; }
+.whatsapp { background:#2563eb; }
+.clear { background:#dc2626; }
+
+.summary-box {
+  background:#1e293b;
+  padding:12px;
+  border-radius:12px;
+  margin-bottom:10px;
+}
+
+.record-item {
+  background:rgba(255,255,255,0.1);
+  padding:10px;
+  border-radius:10px;
+  margin-bottom:8px;
+}
+
+.record-item img {
+  width:100%;
+  height:120px;
+  object-fit:cover;
+  border-radius:8px;
+  margin:5px 0;
+}
+
+.record-actions {
+  display:flex;
+  gap:6px;
+}
+
+.edit { background:#facc15; }
+.delete { background:#dc2626; color:white; }

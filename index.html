@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Battery Invoice FINAL</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1 class="title">🔋 Battery Invoice FINAL</h1>
+
+<div class="image-buttons">
+  <div class="btn" onclick="selectImage(true)">📸 Camera</div>
+  <div class="btn" onclick="selectImage(false)">🖼 Gallery</div>
+</div>
+
+<img id="previewImage" class="preview-img">
+
+<input id="plate" class="input-field" placeholder="Plate No">
+<input id="car" class="input-field" placeholder="Car Model">
+<input id="mileage" class="input-field" placeholder="Mileage">
+<input id="battery" class="input-field" placeholder="Battery">
+<input id="price" type="number" class="input-field" placeholder="Price">
+<input id="place" class="input-field" placeholder="Location">
+
+<div class="payment-buttons">
+  <div class="btn active" id="cashBtn">CASH</div>
+  <div class="btn" id="qrBtn">QR</div>
+</div>
+
+<div class="total-box">
+  <h2>TOTAL</h2>
+  <div id="totalDisplay">RM 0</div>
+</div>
+
+<button class="action-btn save" onclick="saveBill()">SAVE</button>
+<button class="action-btn whatsapp" onclick="sendWhatsApp()">WHATSAPP</button>
+
+<div class="summary-box">
+  <div>Total Invoice: <b id="numBills">0</b></div>
+  <div>Monthly Sales: <b id="monthlySales">RM 0</b></div>
+  <div>Total Sales: <b id="grandSales">RM 0</b></div>
+</div>
+
+<input id="searchInput" class="input-field" placeholder="Search...">
+
+<button class="action-btn" onclick="exportCSV()">EXPORT CSV</button>
+<button class="action-btn clear" onclick="clearAll()">CLEAR ALL</button>
+
+<div id="recordsContainer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
